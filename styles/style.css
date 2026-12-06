@@ -33,7 +33,6 @@ body {
 .header {
   position: relative;
   width: 100%;
-  max-width: 1440px;
   min-height: 100vh;
   margin: 0 auto;
   display: flex;
@@ -41,6 +40,7 @@ body {
   background-image: url("../assets/home/background-home-desktop.jpg");
   background-size: cover;
   background-position: center;
+  padding-left: 65px;
 }
 
 .nav {
@@ -49,7 +49,7 @@ body {
   align-items: center;
   justify-content: space-between;
   margin-top: 40px;
-  padding-left: 55px;
+
 
 }
 
@@ -78,7 +78,7 @@ body {
 
 .nav__links {
   width: 736px;
-   position: relative;
+  position: relative;
   z-index: 2;
   display: flex;
   gap: 48px;
@@ -120,7 +120,7 @@ body {
   flex: 1;
   display: flex;
   align-items: flex-end;
-  padding: 0 165px 131px;
+  padding: 0 0 131px;
 }
 .header__content {
   width: 100%;
@@ -158,10 +158,10 @@ body {
 }
 
 .header__description {
+  width: 550px;
   font-family: var(--font-body);
   font-weight: 400;
   font-size: 18px;
-  line-height: 180%;
   color: var(--color-text);
 }
 
@@ -180,6 +180,7 @@ body {
   letter-spacing: 0.125em;
   text-transform: uppercase;
   text-decoration: none;
+  margin: 0 80px 0 0;
   cursor: pointer;
   transition: box-shadow 0.4s ease, color 0.4s ease;
 }
@@ -207,47 +208,61 @@ body {
   transition: all 0.3s ease-in-out;
 }
 
+
+
 .destination {
   min-height: 100vh;
-  padding: clamp(2rem, 5vw, 4rem) clamp(2rem, 8.5vw, 7.5rem);
-  background-image: url("../assets/destination/background-destination-desktop.jpg");
-  background-size: cover;
-  background-position: center;
+  padding: 43px 73px;
+  background-image: url
+  ("../assets/destination/background-destination-desktop.jpg");
   background-color: var(--color-bg);
 }
 .destination-content {
   display: grid;
-  grid-template-columns: minmax(240px, 300px) minmax(280px, 1fr) minmax(
-      380px,
-      1.1fr
-    );
+  grid-template-columns: 
+  minmax(240px, 300px) 
+  minmax(280px, 1fr)
+  minmax(400px,1.15fr);
   align-items: center;
-  column-gap: 100px;
-}
-/* A lista de estrelas ocupa o mesmo lugar da lista de planetas.
-   Mostre-a com JS (ex.: classe/estado) quando a aba STARS for ativa. */
+  column-gap: 24px;
+ }
+
 .destination-searchStars__popup {
-  display: none;
-}
-/* ---------- Sidebar (lista) ---------- */
-.destination-searchPlanets__popup {
   grid-column: 1;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 0.75rem;
-  align-self: center;
+  gap: 12px;
 }
+
 .destination-nameList {
   grid-column: 1 / -1;
   display: flex;
-  gap: 1.75rem;
-  margin-bottom: 0.5rem;
+  gap: 28px;
+  margin-bottom: 8px;
+}
+
+.destination-nameList__planets--active{
+  color: var(--color-white);
+  border-bottom-color: var(--color-white);
+}
+.destination-nameList__planets {
+  padding-bottom: 0.5rem;
+  font-family: var(--font-label);
+  font-size: 12.8px;
+  letter-spacing: 2.304px;
+  text-transform: uppercase;
+  color: rgba(208, 214, 249, 0.6);
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition:
+    color 0.25s,
+    border-color 0.25s;
 }
 .destination-nameList p {
   padding-bottom: 0.5rem;
   font-family: var(--font-label);
-  font-size: 0.8rem;
-  letter-spacing: 0.18em;
+  font-size: 12.8px;
+  letter-spacing: 2.304px;
   text-transform: uppercase;
   color: rgba(208, 214, 249, 0.6);
   border-bottom: 2px solid transparent;
