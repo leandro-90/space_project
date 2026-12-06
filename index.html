@@ -25,7 +25,7 @@
     <nav class="nav">
 
       <div class="logo">
-        <img class="nav__logo" src="assets/shared/logo.svg" alt="Ícone de estrela." />  
+        <img class="nav__logo" src="assets/shared/logo.svg" alt="Ícone de estrela." /> 
         <span class="header__line"></span>
       </div>
 
@@ -37,10 +37,10 @@
     </ul>
 
     </nav>
-    </div>
-    <div class="content">
+    <main class="content">
       <div class="header__content">
         
+        <div class="header__texts">
         <p class="header__text-top">So, you want to travel to</p>
         <h1 class="header__title">Space</h1>
         <p class="header__description">
@@ -49,9 +49,12 @@
           Well sit back, and relax because we’ll give you a truly out of this
           world experience!
         </p>
-        <a href="#" class="header__explore">Explore</a>
+        </div>
+      
+      <a href="#idestination" class="header__explore">Explore</a>
+
       </div>
-    </div>
+    </main>
   </header>
   <main>
     <!-- -------------------------------------------- seção destination ------------------------------------------------------------- -->
@@ -59,10 +62,13 @@
       <div class="destination-content">
         <!-- Popup dos planetas. -->
         <div class="destination-searchPlanets__popup">
-          <div class="destination-nameList">
-            <p class="destination-nameList__planets">PLANETS</p>
-            <p class="destination-nameList__plantes">STARS</p>
-          </div>
+          <!--------lista de estrelas(oculta até a js alterna a aba)-->
+        </div class="destination-searchPlanets__popup">
+        <div class="destination-nameList">
+          <p class="destination-nameList__planets">PLANETS</p>
+          <p class="destination-nameList__plantes">STARS</p>
+        </div>
+      </div>
           <!-- Campo de pesquisa da lista PLANETS e STARS. -->
           <search class="destination-planets__search">
             <label class="destination-planets__iconeSearch" for="search">
