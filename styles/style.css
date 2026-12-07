@@ -213,8 +213,7 @@ body {
 .destination {
   min-height: 100vh;
   padding: 43px 73px;
-  background-image: url
-  ("../assets/destination/background-destination-desktop.jpg");
+  background-image: url("../assets/destination/background-destination-desktop.jpg");
   background-color: var(--color-bg);
 }
 .destination-content {
@@ -227,11 +226,17 @@ body {
   column-gap: 24px;
  }
 
-.destination-searchStars__popup {
-  grid-column: 1;
+.destination-searchPlanets__popup {
+  grid-column: 1;;
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  grid-template-columns: auto minmax(280px, 1fr);
+  gap: 24px;
+}
+.destination-searchStars__popup {
+  grid-column: 1;;
+  display: grid;
+  grid-template-columns: auto minmax(280px, 1fr);
+  gap: 24px;
 }
 
 .destination-nameList {
@@ -316,10 +321,10 @@ body {
   width: 100%;
   appearance: none;
   -webkit-appearance: none;
-  padding: 0.65rem 1.8rem 0.65rem 0.8rem;
+  padding: 10.4px 28.8px 10.4px 12.8px;
   font-family: var(--font-label);
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
+  font-size: 12.8px;
+  letter-spacing: 0.96px;
   color: var(--color-text);
   background-color: rgba(255, 255, 255, 0.04);
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6' fill='none' stroke='%23d0d6f9' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath d='m1 1 4 4 4-4'/%3E%3C/svg%3E");
@@ -342,18 +347,19 @@ body {
 /* Lista de planetas */
 .destination-nav__listPlanets {
   grid-column: 1 / -1;
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
   margin-top: 0.5rem;
 }
+.destination-nav__listPlanets-item--active {
+padding-block: 12.8px;
+color: var(--color-white);
+background: rgba(255, 255, 255, 0.08);
+border-color: rgba(208, 214, 249, 0.3);
+}
 .destination-nav__listPlanets-item {
-  position: relative;
   display: flex;
   align-items: center;
   gap: 0.9rem;
-  padding: 0.55rem 0.75rem;
-  list-style: none;
+  padding: 0.6rem 0.75rem;
   font-family: var(--font-label);
   font-size: 0.8rem;
   letter-spacing: 0.15em;
@@ -365,7 +371,7 @@ body {
     background-color 0.25s,
     border-color 0.25s;
 }
-.destination-nav__listPlanets-item img {
+.destination__iconImageList-planets {
   width: 28px;
   height: 28px;
   border-radius: 50%;

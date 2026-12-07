@@ -61,76 +61,74 @@
     <section class="destination" id="idestination">
       <div class="destination-content">
         <!-- Popup dos planetas. -->
-        <!--------lista de estrelas(oculta até a js alterna a aba)-->
         <div class="destination-searchPlanets__popup">
-        <div class="destination-nameList">
-          <p class="destination-nameList__planets destination-nameList__planets--active">PLANETS</p>
-          <p class="destination-nameList__plantes">STARS</p>
+          <!--------lista de estrelas(oculta até a js alterna a aba)-->
+          <div class="destination-searchStars__popup">
+            <div class="destination-nameList">
+              <p class="destination-nameList__planets destination-nameList__planets--active">PLANETS</p>
+              <p class="destination-nameList__plantes">STARS</p>
+          </div>
         </div>
           <!-- Campo de pesquisa da lista PLANETS e STARS. -->
           <search class="destination-planets__search">
-            <label class="destination-planets__iconeSearch" for="search">
-              <input 
-              class="destination-inputSearch" 
-              id="search" 
-              type="search" 
-              autocomplete="off" 
-              minlength="5"
-              maxlength="10" 
-              placeholder="Search planets.."/>
-            </label>
+            <label class="destination-planets__iconeSearch" for="search"></label>
+            <input class="destination-inputSearch" id="search" type="search" autocomplete="off" minlength="5" maxlength="10" placeholder="Search planets">
           </search>
           <!-- Pesquisa de planetas por opções selecionadas. -->
-          <select class="destination__selectList-planets">
-            <!-- Seleção de planetas. -->
-            <option class="destination__option-planets" value="All types">All types</option>
-            <option class="destination__option-planets" value="mars">mars</option>
-            <option class="destination__option-planets" value="earth">earth</option>
-            <option class="destination__option-planets" value="jupiter">jupiter</option>
-            <option class="destination__option-planets" value="saturn">saturn</option>
-            <option class="destination__option-planets" value="uranus">uranus</option>
-            <option class="destination__option-planets" value="neptune">neptune</option>
-            <option class="destination__option-planets" value="pluto">pluto</option>
+          <select aria-label="filter planets by type">
+            <option value="All types">All types</option>
+            <option value="mars">mars</option>
+            <option value="earth">earth</option>
+            <option value="jupiter">jupiter</option>
+            <option value="saturn">saturn</option>
+            <option value="uranus">uranus</option>
+            <option value="neptune">neptune</option>
+            <option value="pluto">pluto</option>
           </select>
-          <select class="destination__orderPlanets">
+          <select aria-label="Sort Planets">
             <!-- Seleção por ordem. -->
-            <option class="destination__orderPlanets-item" value="Sort by">Sort by</option>
-            <option class="destination__orderPlanets-item" value="alphabetical order">alphabetical order</option>
-            <option class="destination__orderPlanets-item" value="ascending order">
-              ascending order of planets
-            </option>
-            <option class="destination__orderPlanets-item" value="descending order of planets">
-              descending order of planets
-            </option>
+            <option  value="Sort by">Sort by</option>
+            <option  value="alphabetical order">alphabetical order</option>
+            <option  value="ascending order">ascending order of planets</option>
+            <option  value="descending order of planets">descending order of planets</option>
           </select>
-          <ul class="destination__listPlanets">
-            <!-- Lista de planets -->
-            <li class="destination__listPlanets-item">
-              <img class="destination__iconImageList-planets" src="assets/destination/image-mars.png"
-                alt="Imagem de marte" />
-              <p class="destination__namePlanet-item">MARS</p>
+
+          <!-- Lista de planets -->
+          <nav class="destination-nav__listPlanets" arial-label="Planets">
+            <li class="destination-nav__listPlanets-item">
+              <img class="destination__iconImageList-planets" src="assets/destination/image-mars.png" alt="" />
+            <p class="destination-nav__namePlanet-item">MARS</p>
             </li>
-            <li class="destination__listPlanets-item">
+            <li class="destination-nav__listPlanets-item">
               <img class="destination__iconImageList-planets" src="assets/destination/image-earth.png" alt="" />
-              <p class="destination__namePlanet-item">EARTH</p>
+              <p class="destination-nav__namePlanet-item">EARTH</p>
             </li>
-            <li class="destination__listPlanets-item">
+            <li class="destination-nav__listPlanets-item">
               <img class="destination__iconImageList-planets" src="assets/destination/image-jupiter.png" alt="" />
-              <p class="destination__namePlanet-item">JUPITER</p>
+              <p class="destination-nav__namePlanet-item">JUPITER</p>
             </li>
-            <li class="destination__listPlanets-item">
+            <li class="destination-nav__listPlanets-item">
               <img class="destination__iconImageList-planets" src="assets/destination/image-saturn.png" alt="" />
-              <p class="destination__namePlanet-item">SATURN</p>
+              <p class="destination-nav__namePlanet-item">SATURN</p>
             </li>
-            <li class="destination__listPlanets-item">
+            <li class="destination-nav__listPlanets-item">
               <img class="destination__iconImageList-planets" src="assets/destination/image-uranus.webp" alt="" />
-              <p class="destination__namePlanet-item">URANUS</p>
+              <p class="destination-nav__namePlanet-item">URANUS</p>
             </li>
-          </ul>
+            <li class="destination-nav__listPlanets-item">
+              <img class="destination__iconImageList-planets" src="assets/destination/imagem_estrela_sol.png" alt="" />
+              <p class="destination-nav__namePlanet-item">NEPTUNE</p>
+            </li>
+            <li class="destination-nav__listPlanets-item">
+              <img class="destination__iconImageList-planets" src="assets/destination/image-moon.png" alt="" />
+              <p class="destination-nav__namePlanet-item">PLUTO</p>
+            </li>
+          </nav>
         </div>
         <img class="destination__imageMain" src="assets/destination/image-mars.png"
           alt="Foto ilustrativa da estrela sírius" />
         <div class="destination-grid__dataPlanet">
+          
           <!-- Aqui ficará os dados do planeta atual. -->
           <div class="destination-grid__childElement_grid">
             <p class="destination_grid__titlePlanet">PLANET</p>
@@ -195,7 +193,7 @@
       </div>
     </section>
     <!-- --------------------------------------------- seção crew ------------------------------------------------------------ -->
-    <section class="crew" id="icrew">
+    <section class="crew" id="crew">
       <div class="crew__content">
         <div class="crew-title">
           <h3>MEET YOUR CREW</h3>
