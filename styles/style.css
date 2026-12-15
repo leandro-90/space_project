@@ -236,14 +236,14 @@ body {
   gap: 0.75rem;
 }
 
-.destination-nameList {
+.destination-nameList{
   grid-column: 1 / -1;
   display: flex;
   gap: 1.75rem;
   margin-bottom: 0.5rem;
 }
 
-.destination-nameList {
+.destination-nameList__planets  {
 padding-bottom: 0.5rem;
 font-family: var(--font-label);
 font-size: 0.8rem;
@@ -254,7 +254,17 @@ cursor: pointer;
 transition: color 0.25s, border-color 0.25s;
 letter-spacing: 0.18em;
 }
-
+.destination-nameList__stars{
+padding-bottom: 0.5rem;
+font-family: var(--font-label);
+font-size: 0.8rem;
+text-transform: uppercase;
+color: rgba(208, 214, 249, 0.6);
+border-bottom: 2px solid transparent;
+cursor: pointer;
+transition: color 0.25s, border-color 0.25s;
+letter-spacing: 0.18em;
+}
 .destination-nameList__planets:hover {
 color: var(--color-white);
 }
@@ -368,7 +378,7 @@ border-radius: 50%;
 
 .destination-nav__listPlanets-item:hover, 
 .destination-nav__listStars-item:hover {
-background: rgba(255, 255, 255, 0.05);
+background: rgba(238, 232, 232, 0.05);
 }
 
 /* Item selecionado */
@@ -386,7 +396,7 @@ line-height: 1;
 }
 
 /* ---------- Imagem central ---------- */
-.destination-image {
+.destination__image {
   grid-column: 2;
   justify-self: center;
   width: 100%;
@@ -480,14 +490,14 @@ border-top: 1px solid rgba(208, 214, 249, 0.2);
 }
 
 .destination-card__icon {
-  flex: none;
-  width: 24px;
-  height: 24px;
+  width: 32px;
+  height: 32px;
   fill: none;
-  stroke: rgba(208, 214, 249, 0.85);
-  stroke-width: 1.6;
+  stroke: #d0d6f9;
+  stroke-width: 1.5;
   stroke-linecap: round;
   stroke-linejoin: round;
+  flex-shrink: 0;
 }
 
 .destination-card__label {

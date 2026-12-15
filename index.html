@@ -66,7 +66,7 @@
           <div class="destination-searchStars__popup">
             <div class="destination-nameList">
               <p class="destination-nameList__planets destination-nameList__planets--active">PLANETS</p>
-              <p class="destination-nameList__plantes">STARS</p>
+              <p class="destination-nameList__stars">STARS</p>
           </div>
         </div>
           <!-- Campo de pesquisa da lista PLANETS e STARS. -->
@@ -125,69 +125,114 @@
             </li>
           </nav>
         </div>
-        <img class="destination__imageMain" src="assets/destination/image-mars.png"
+        <img class="destination__image" src="assets/destination/image-mars.png"
           alt="Foto ilustrativa da estrela sírius" />
 
           <!-- Aqui ficará os dados do planeta atual. -->
           <div class="destination-data">
-            <div class="destination-data__intro">
-
-              ____________________________________________
-              <p class="destination-data__index">PLANET</p>
-              <h1 class="destination-data__title">MARS</h1>
-              <p class="destination-grid__description">
-                "The fourth planet from the sun, Mars is a cold, rocky world known for its red appearence, caused by iron oxide in its soil.It`s one of the most explored planets and a key target in the search for past life beyond earth.
+          <div class="destination-data__intro">
+            <div class="destination-data__main">
+              <p class="destination-data__index">PLANETS</p>
+              <h2 class="destination-data__title">Mars</h2>
+              <p class="destination-data__description">
+                The fourth planet from the Sun, Mars is a cold, rocky world known for its red appearance,
+                caused by iron oxide in its soil. It’s one of the most explored planets and a key target in
+                the search for past life beyond Earth.
               </p>
-              <div class="destination-grid__cardItems">
-            <div class="destination-grid__cardUp">
-              <img class="destination-grid__cardUp-image" src="" alt="" />logo
-              <p class="destination-grid__cardUp-title">type</p>
-              <p class="destination-grid__cardUp-text">Terrestrial planet</p>
             </div>
-            <div class="destination-grid__cardBottom">
-              <img class="destination-grid__cardBottom-image" src="" alt="" />logo
-              <p class="destination-grid__cardBottom-title">texto</p>
-              <p class="destination-grid__cardBottom-text">texto</p>
-            </div>
+            <ul class="destination-data__meta">
+              <li class="destination-card__meta">
+                <svg class="destination-card__icon" aria-hidden="true"><symbol id="icon-star" viewBox="0 0 24 24">
+      <path d="M12 2C12.8 7.5 16.5 11.2 22 12C16.5 12.8 12.8 16.5 12 22C11.2 16.5 7.5 12.8 2 12C7.5 11.2 11.2 7.5 12 2Z"/>
+    </symbol><use href="#icon-star" /></svg>
+                <div>
+                  <p class="destination-card__label">Type</p>
+                  <p class="destination-card__value">Terrestrial Planet</p>
+                </div>
+              </li>
+              <li class="destination-card__meta">
+                <svg class="destination-card__icon" aria-hidden="true">
+                  <symbol id="icon-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+    </symbol><use href="#icon-sun"/></svg>
+                <div>
+                  <p class="destination-card__label">Host star</p>
+                  <p class="destination-card__value">Sun</p>
+                </div>
+              </li>
+            </ul>
           </div>
-          <div class="destination-grid__subgrid">
-            <div class="destination-grid__itemElement">
-              <img class="destination-grid__itemImage" src="" alt="" />logo
-              <p class="destination-grid__itemText-up">texto</p>
-              <p class="destination-grid__itemText-bottom">texto</p>
-            </div>
-            <div class="destination-grid__itemElement">
-              <img class="destination-grid__itemImage" src="" alt="" />logo
-              <p class="destination-grid__itemText-up">texto</p>
-              <p class="destination-grid__itemText-bottom">texto</p>
-            </div>
-            <div class="destination-grid__itemElement">
-              <img class="destination-grid__itemImage" src="" alt="" />logo
-              <p class="destination-grid__itemText-up">texto</p>
-              <p class="destination-grid__itemText-bottom">texto</p>
-            </div>
-            <div class="destination-grid__itemElement">
-              <img class="destination-grid__itemImage" src="" alt="" />logo
-              <p class="destination-grid__itemText-up">texto</p>
-              <p class="destination-grid__itemText-bottom">texto</p>
-            </div>
-            <div class="destination-grid__itemElement">
-              <img class="destination-grid__itemImage" src="" alt="" />logo
-              <p class="destination-grid__itemText-up">texto</p>
-              <p class="destination-grid__itemText-bottom">texto</p>
-            </div>
-            <div class="destination-grid__itemElement">
-              <img class="destination-grid__itemImage" src="" alt="" />logo
-              <p class="destination-grid__itemText-up">texto</p>
-              <p class="destination-grid__itemText-bottom">texto</p>
-            </div>
-            <div class="destination-grid__itemElement">
-              <img class="destination-grid__itemImage" src="" alt="" />logo
-              <p class="destination-grid__itemText-up">texto</p>
-              <p class="destination-grid__itemText-bottom">texto</p>
-            </div>
-          </div>
-          </div>
+
+          <ul class="destination-stats">
+            <li class="destination-card">
+              <svg class="destination-card__icon" aria-hidden="true">
+                <symbol id="icon-weight" viewBox="0 0 24 24">
+    <circle cx="12" cy="5.5" r="2.5"/>
+    <path d="M8 9h8l2.5 11h-13z"/>
+  </symbol><use href="#icon-weight" /></svg>
+              <div>
+                <p class="destination-card__label">Mass</p>
+                <p class="destination-card__value">6.39 × 10<sup>23</sup> kg</p>
+              </div>
+            </li>
+            <li class="destination-card">
+              <svg class="destination-card__icon" aria-hidden="true"><symbol id="icon-radius" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9"/>
+    <path d="M5.6 18.4L18.4 5.6"/>
+  </symbol><use href="#icon-radius" /></svg>
+              <div>
+                <p class="destination-card__label">Radius</p>
+                <p class="destination-card__value">3,389.5 km</p>
+              </div>
+            </li>
+            <li class="destination-card">
+              <svg class="destination-card__icon" aria-hidden="true"><symbol id="icon-temp" viewBox="0 0 24 24">
+    <path d="M14 14.76V4a2 2 0 0 0-4 0v10.76a4 4 0 1 0 4 0z"/>
+  </symbol><use href="#icon-temp" /></svg>
+              <div>
+                <p class="destination-card__label">Average temp.</p>
+                <p class="destination-card__value">−63°C</p>
+              </div>
+            </li>
+            <li class="destination-card">
+              <svg class="destination-card__icon" aria-hidden="true"><symbol id="icon-orbit" viewBox="0 0 24 24">
+    <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-30 12 12)"/>
+    <circle cx="12" cy="12" r="3"/>
+  </symbol>
+<use href="#icon-orbit" /></svg>
+              <div>
+                <p class="destination-card__label">Orbital period</p>
+                <p class="destination-card__value">687 days</p>
+              </div>
+            </li>
+            <li class="destination-card">
+              <svg class="destination-card__icon" aria-hidden="true"><use href="#icon-sun" /></svg>
+              <div>
+                <p class="destination-card__label">Distance from Sun</p>
+                <p class="destination-card__value">1.52 AU</p>
+              </div>
+            </li>
+            <li class="destination-card">
+              <svg class="destination-card__icon" aria-hidden="true"><symbol id="icon-moon" viewBox="0 0 24 24">
+    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/>
+  </symbol><use href="#icon-moon" /></svg>
+              <div>
+                <p class="destination-card__label">Moons</p>
+                <p class="destination-card__value">2</p>
+              </div>
+            </li>
+            <li class="destination-card destination-card--wide">
+              <svg class="destination-card__icon" aria-hidden="true"><symbol id="icon-info" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9"/>
+    <path d="M12 11v5M12 8h.01"/>
+  </symbol><use href="#icon-info" /></svg>
+              <div>
+                <p class="destination-card__label">Quick fact</p>
+                <p class="destination-card__value">A day on Mars lasts 24.6 hours.</p>
+              </div>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
