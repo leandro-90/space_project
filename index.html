@@ -1,284 +1,403 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Um pequeno projeto sobre o espaço e suas particularidades"
+    />
+    <meta name="keywords" content="HTML5 | CSS3 | JavaScript" />
+    <meta
+      name="author"
+      content="Leandro - Marcela - Nicolas - Wilson - Wederson"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow&family=Bellefair&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow&family=Bellefair&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <title>Frontend Mentor | Space tourism website</title>
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Um pequeno projeto sobre o espaço e suas particularidades" />
-  <meta name="keywords" content="HTML5 | CSS3 | JavaScript" />
-  <meta name="author" content="Leandro - Marcela - Nicolas - Wilson - Wederson" />
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow&family=Bellefair&display=swap"
-    rel="stylesheet" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow&family=Bellefair&display=swap"
-    rel="stylesheet" />
-  <link rel="stylesheet" href="./styles/style.css" />
-  <title>Frontend Mentor | Space tourism website</title>
-</head>
-
-<body>
-  <header class="header">
-    <nav class="nav">
-
-      <div class="logo">
-        <img class="nav__logo" src="assets/shared/logo.svg" alt="Ícone de estrela." /> 
-        <span class="header__line"></span>
-      </div>
-
-    <ul class="nav__links">
-      <li class="nav__link nav__link--active"><a href="#">Home</a></li>
-      <li class="nav__link"><a href="#destination">Destination</a></li>
-      <li class="nav__link"><a href="#crew">Crew</a></li>
-      <li class="nav__link"><a href="#technology">Technology</a></li>
-    </ul>
-
-    </nav>
-    <main class="content">
-      <div class="header__content">
-        
-        <div class="header__texts">
-        <p class="header__text-top">So, you want to travel to</p>
-        <h1 class="header__title">Space</h1>
-        <p class="header__description">
-          Let’s face it; if you want to go to space, you might as well
-          genuinely go to outer space and not hover kind of on the edge of it.
-          Well sit back, and relax because we’ll give you a truly out of this
-          world experience!
-        </p>
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <div class="logo">
+          <img
+            class="nav__logo"
+            src="assets/shared/logo.svg"
+            alt="Ícone de estrela."
+          />
+          <span class="header__line"></span>
         </div>
-      
-      <a href="#destination" class="header__explore">Explore</a>
 
-      </div>
-    </main>
-  </header>
-  <main>
-    <!-- -------------------------------------------- seção destination ------------------------------------------------------------- -->
-    <section class="destination" id="destination">
-      <div class="destination-content">
-        <!-- Popup dos planetas. -->
-        <div class="destination-searchPlanets__popup">
-          <!--------lista de estrelas(oculta até a js alterna a aba)-->
-          <div class="destination-searchStars__popup">
-            <div class="destination-nameList">
-              <p class="destination-nameList__planets destination-nameList__planets--active">PLANETS</p>
-              <p class="destination-nameList__stars">STARS</p>
+        <ul class="nav__links">
+          <li class="nav__link nav__link--active"><a href="#">Home</a></li>
+          <li class="nav__link"><a href="#destination">Destination</a></li>
+          <li class="nav__link"><a href="#crew">Crew</a></li>
+          <li class="nav__link"><a href="#technology">Technology</a></li>
+        </ul>
+      </nav>
+      <main class="content">
+        <div class="header__content">
+          <div class="header__texts">
+            <p class="header__text-top">So, you want to travel to</p>
+            <h1 class="header__title">Space</h1>
+            <p class="header__description">
+              Let’s face it; if you want to go to space, you might as well
+              genuinely go to outer space and not hover kind of on the edge of
+              it. Well sit back, and relax because we’ll give you a truly out of
+              this world experience!
+            </p>
           </div>
-        </div>
-          <!-- Campo de pesquisa da lista PLANETS e STARS. -->
-          <search class="destination-planets__search">
-            <label class="destination-planets__iconeSearch" for="search"></label>
-            <input class="destination-inputSearch" id="search" type="search" autocomplete="off" minlength="5" maxlength="10" placeholder="Search planets">
-          </search>
-          <!-- Pesquisa de planetas por opções selecionadas. -->
-          <select aria-label="filter planets by type">
-            <option value="All types">All types</option>
-            <option value="mars">mars</option>
-            <option value="earth">earth</option>
-            <option value="jupiter">jupiter</option>
-            <option value="saturn">saturn</option>
-            <option value="uranus">uranus</option>
-            <option value="neptune">neptune</option>
-            <option value="pluto">pluto</option>
-          </select>
-          <select aria-label="Sort Planets">
-            <!-- Seleção por ordem. -->
-            <option  value="Sort by">Sort by</option>
-            <option  value="alphabetical order">alphabetical order</option>
-            <option  value="ascending order">ascending order of planets</option>
-            <option  value="descending order of planets">descending order of planets</option>
-          </select>
 
-          <!-- Lista de planets -->
-          <nav class="destination-nav__listPlanets" arial-label="Planets">
-            <li class="destination-nav__listPlanets-item">
-              <img class="destination__iconImageList-planets" src="assets/destination/image-mars.png" alt="" />
-            <p class="destination-nav__namePlanet-item">MARS</p>
-            </li>
-            <li class="destination-nav__listPlanets-item">
-              <img class="destination__iconImageList-planets" src="assets/destination/image-earth.png" alt="" />
-              <p class="destination-nav__namePlanet-item">EARTH</p>
-            </li>
-            <li class="destination-nav__listPlanets-item">
-              <img class="destination__iconImageList-planets" src="assets/destination/image-jupiter.png" alt="" />
-              <p class="destination-nav__namePlanet-item">JUPITER</p>
-            </li>
-            <li class="destination-nav__listPlanets-item">
-              <img class="destination__iconImageList-planets" src="assets/destination/image-saturn.png" alt="" />
-              <p class="destination-nav__namePlanet-item">SATURN</p>
-            </li>
-            <li class="destination-nav__listPlanets-item">
-              <img class="destination__iconImageList-planets" src="assets/destination/image-uranus.webp" alt="" />
-              <p class="destination-nav__namePlanet-item">URANUS</p>
-            </li>
-            <li class="destination-nav__listPlanets-item">
-              <img class="destination__iconImageList-planets" src="assets/destination/image-neptune.png" alt="" />
-              <p class="destination-nav__namePlanet-item">NEPTUNE</p>
-            </li>
-            <li class="destination-nav__listPlanets-item">
-              <img class="destination__iconImageList-planets" src="assets/destination/imagem_plotão.png" alt="" />
-              <p class="destination-nav__namePlanet-item">PLUTO</p>
-            </li>
-          </nav>
+          <a href="#destination" class="header__explore">Explore</a>
         </div>
-        <img class="destination__image" src="assets/destination/image-mars.png"
-          alt="Foto ilustrativa da estrela sírius" />
+      </main>
+    </header>
+    <main>
+      <!-- -------------------------------------------- seção destination ------------------------------------------------------------- -->
+      <section class="destination" id="destination">
+        <div class="destination-content">
+          <!-- Popup dos planetas. -->
+          <div class="destination-searchPlanets__popup">
+            <!--------lista de estrelas(oculta até a js alterna a aba)-->
+            <div class="destination-searchStars__popup">
+              <div class="destination-nameList">
+                <p
+                  class="destination-nameList__planets destination-nameList__planets--active"
+                >
+                  PLANETS
+                </p>
+                <p class="destination-nameList__stars">STARS</p>
+              </div>
+            </div>
+            <!-- Campo de pesquisa da lista PLANETS e STARS. -->
+            <search class="destination-planets__search">
+              <label
+                class="destination-planets__iconeSearch"
+                for="search"
+              ></label>
+              <input
+                class="destination-inputSearch"
+                id="search"
+                type="search"
+                autocomplete="off"
+                minlength="5"
+                maxlength="10"
+                placeholder="Search planets"
+              />
+            </search>
+            <!-- Pesquisa de planetas por opções selecionadas. -->
+            <select
+              class="destination__select-planets"
+              aria-label="filter planets by type"
+            >
+              <option>All types</option>
+              <option value="mars">mars</option>
+              <option value="earth">earth</option>
+              <option value="jupiter">jupiter</option>
+              <option value="saturn">saturn</option>
+              <option value="uranus">uranus</option>
+              <option value="neptune">neptune</option>
+              <option value="pluto">pluto</option>
+            </select>
+            <select aria-label="Sort Planets">
+              <!-- Seleção por ordem. -->
+              <option value="Sort by">Sort by</option>
+              <option value="alphabetical order">alphabetical order</option>
+              <option value="ascending order">
+                ascending order of planets
+              </option>
+              <option value="descending order of planets">
+                descending order of planets
+              </option>
+            </select>
+
+            <!-- Lista de planets -->
+            <nav class="destination-nav__listPlanets" arial-label="Planets">
+              <li class="destination-nav__listPlanets-item" id="mars">
+                <img
+                  class="destination__iconImageList-planets"
+                  src="assets/destination/image-mars.png"
+                  alt=""
+                />
+                <p class="destination-nav__namePlanet-item">MARS</p>
+              </li>
+              <li class="destination-nav__listPlanets-item" id="earth">
+                <img
+                  class="destination__iconImageList-planets"
+                  src="assets/destination/image-earth.png"
+                  alt=""
+                />
+                <p class="destination-nav__namePlanet-item">EARTH</p>
+              </li>
+              <li class="destination-nav__listPlanets-item" id="jupiter">
+                <img
+                  class="destination__iconImageList-planets"
+                  src="assets/destination/image-jupiter.png"
+                  alt=""
+                />
+                <p class="destination-nav__namePlanet-item">JUPITER</p>
+              </li>
+              <li class="destination-nav__listPlanets-item" id="saturn">
+                <img
+                  class="destination__iconImageList-planets"
+                  src="assets/destination/image-saturn.png"
+                  alt=""
+                />
+                <p class="destination-nav__namePlanet-item">SATURN</p>
+              </li>
+              <li class="destination-nav__listPlanets-item" id="uranus">
+                <img
+                  class="destination__iconImageList-planets"
+                  src="assets/destination/image-uranus.webp"
+                  alt=""
+                />
+                <p class="destination-nav__namePlanet-item">URANUS</p>
+              </li>
+              <li class="destination-nav__listPlanets-item" id="neptune">
+                <img
+                  class="destination__iconImageList-planets"
+                  src="assets/destination/image-neptune.png"
+                  alt=""
+                />
+                <p class="destination-nav__namePlanet-item">NEPTUNE</p>
+              </li>
+              <li class="destination-nav__listPlanets-item" id="pluto">
+                <img
+                  class="destination__iconImageList-planets"
+                  src="assets/destination/imagem_plotão.png"
+                  alt=""
+                />
+                <p class="destination-nav__namePlanet-item">PLUTO</p>
+              </li>
+            </nav>
+          </div>
+          <img
+            class="destination__image"
+            src="assets/destination/image-mars.png"
+            alt="Foto ilustrativa da estrela sírius"
+          />
 
           <!-- Aqui ficará os dados do planeta atual. -->
           <div class="destination-data">
-          <div class="destination-data__intro">
-            <div class="destination-data__main">
-              <p class="destination-data__index">PLANETS</p>
-              <h2 class="destination-data__title">Mars</h2>
-              <p class="destination-data__description">
-                The fourth planet from the Sun, Mars is a cold, rocky world known for its red appearance,
-                caused by iron oxide in its soil. It’s one of the most explored planets and a key target in
-                the search for past life beyond Earth.
-              </p>
+            <div class="destination-data__intro">
+              <div class="destination-data__main">
+                <p class="destination-data__index">PLANETS</p>
+                <h2 class="destination-data__title">Mars</h2>
+                <p class="destination-data__description">
+                  The fourth planet from the Sun, Mars is a cold, rocky world
+                  known for its red appearance, caused by iron oxide in its
+                  soil. It’s one of the most explored planets and a key target
+                  in the search for past life beyond Earth.
+                </p>
+              </div>
+              <ul class="destination-data__meta">
+                <li class="destination-card__meta">
+                  <svg class="destination-card__icon" aria-hidden="true">
+                    <symbol id="icon-star" viewBox="0 0 24 24">
+                      <path
+                        d="M12 2C12.8 7.5 16.5 11.2 22 12C16.5 12.8 12.8 16.5 12 22C11.2 16.5 7.5 12.8 2 12C7.5 11.2 11.2 7.5 12 2Z"
+                      />
+                    </symbol>
+                    <use href="#icon-star" />
+                  </svg>
+                  <div>
+                    <p class="destination-card__label">Type</p>
+                    <p class="destination-card__value">Terrestrial Planet</p>
+                  </div>
+                </li>
+                <li class="destination-card__meta">
+                  <svg class="destination-card__icon" aria-hidden="true">
+                    <symbol id="icon-sun" viewBox="0 0 24 24">
+                      <circle cx="12" cy="12" r="4" />
+                      <path
+                        d="M12 2v2M12 20v2M2 12h2M20 12h2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"
+                      />
+                    </symbol>
+                    <use href="#icon-sun" />
+                  </svg>
+                  <div>
+                    <p class="destination-card__label">Host star</p>
+                    <p class="destination-card__value">Sun</p>
+                  </div>
+                </li>
+              </ul>
             </div>
-            <ul class="destination-data__meta">
-              <li class="destination-card__meta">
-                <svg class="destination-card__icon" aria-hidden="true"><symbol id="icon-star" viewBox="0 0 24 24">
-      <path d="M12 2C12.8 7.5 16.5 11.2 22 12C16.5 12.8 12.8 16.5 12 22C11.2 16.5 7.5 12.8 2 12C7.5 11.2 11.2 7.5 12 2Z"/>
-    </symbol><use href="#icon-star" /></svg>
+
+            <ul class="destination-stats">
+              <li class="destination-card">
+                <svg class="destination-card__icon" aria-hidden="true">
+                  <symbol id="icon-weight" viewBox="0 0 24 24">
+                    <circle cx="12" cy="5.5" r="2.5" />
+                    <path d="M8 9h8l2.5 11h-13z" />
+                  </symbol>
+                  <use href="#icon-weight" />
+                </svg>
                 <div>
-                  <p class="destination-card__label">Type</p>
-                  <p class="destination-card__value">Terrestrial Planet</p>
+                  <p class="destination-card__label">Mass</p>
+                  <p class="destination-card__value">
+                    6.39 × 10<sup>23</sup> kg
+                  </p>
                 </div>
               </li>
-              <li class="destination-card__meta">
+              <li class="destination-card">
                 <svg class="destination-card__icon" aria-hidden="true">
-                  <symbol id="icon-sun" viewBox="0 0 24 24">
-      <circle cx="12" cy="12" r="4"/>
-      <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
-    </symbol><use href="#icon-sun"/></svg>
+                  <symbol id="icon-radius" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M5.6 18.4L18.4 5.6" />
+                  </symbol>
+                  <use href="#icon-radius" />
+                </svg>
                 <div>
-                  <p class="destination-card__label">Host star</p>
-                  <p class="destination-card__value">Sun</p>
+                  <p class="destination-card__label">Radius</p>
+                  <p class="destination-card__value">3,389.5 km</p>
+                </div>
+              </li>
+              <li class="destination-card">
+                <svg class="destination-card__icon" aria-hidden="true">
+                  <symbol id="icon-temp" viewBox="0 0 24 24">
+                    <path d="M14 14.76V4a2 2 0 0 0-4 0v10.76a4 4 0 1 0 4 0z" />
+                  </symbol>
+                  <use href="#icon-temp" />
+                </svg>
+                <div>
+                  <p class="destination-card__label">Average temp.</p>
+                  <p class="destination-card__value">−63°C</p>
+                </div>
+              </li>
+              <li class="destination-card">
+                <svg class="destination-card__icon" aria-hidden="true">
+                  <symbol id="icon-orbit" viewBox="0 0 24 24">
+                    <ellipse
+                      cx="12"
+                      cy="12"
+                      rx="10"
+                      ry="4"
+                      transform="rotate(-30 12 12)"
+                    />
+                    <circle cx="12" cy="12" r="3" />
+                  </symbol>
+                  <use href="#icon-orbit" />
+                </svg>
+                <div>
+                  <p class="destination-card__label">Orbital period</p>
+                  <p class="destination-card__value">687 days</p>
+                </div>
+              </li>
+              <li class="destination-card">
+                <svg class="destination-card__icon" aria-hidden="true">
+                  <use href="#icon-sun" />
+                </svg>
+                <div>
+                  <p class="destination-card__label">Distance from Sun</p>
+                  <p class="destination-card__value">1.52 AU</p>
+                </div>
+              </li>
+              <li class="destination-card">
+                <svg class="destination-card__icon" aria-hidden="true">
+                  <symbol id="icon-moon" viewBox="0 0 24 24">
+                    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z" />
+                  </symbol>
+                  <use href="#icon-moon" />
+                </svg>
+                <div>
+                  <p class="destination-card__label">Moons</p>
+                  <p class="destination-card__value">2</p>
+                </div>
+              </li>
+              <li class="destination-card destination-card--wide">
+                <svg class="destination-card__icon" aria-hidden="true">
+                  <symbol id="icon-info" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 11v5M12 8h.01" />
+                  </symbol>
+                  <use href="#icon-info" />
+                </svg>
+                <div>
+                  <p class="destination-card__label">Quick fact</p>
+                  <p class="destination-card__value">
+                    A day on Mars lasts 24.6 hours.
+                  </p>
                 </div>
               </li>
             </ul>
           </div>
-
-          <ul class="destination-stats">
-            <li class="destination-card">
-              <svg class="destination-card__icon" aria-hidden="true">
-                <symbol id="icon-weight" viewBox="0 0 24 24">
-    <circle cx="12" cy="5.5" r="2.5"/>
-    <path d="M8 9h8l2.5 11h-13z"/>
-  </symbol><use href="#icon-weight" /></svg>
-              <div>
-                <p class="destination-card__label">Mass</p>
-                <p class="destination-card__value">6.39 × 10<sup>23</sup> kg</p>
-              </div>
-            </li>
-            <li class="destination-card">
-              <svg class="destination-card__icon" aria-hidden="true"><symbol id="icon-radius" viewBox="0 0 24 24">
-    <circle cx="12" cy="12" r="9"/>
-    <path d="M5.6 18.4L18.4 5.6"/>
-  </symbol><use href="#icon-radius" /></svg>
-              <div>
-                <p class="destination-card__label">Radius</p>
-                <p class="destination-card__value">3,389.5 km</p>
-              </div>
-            </li>
-            <li class="destination-card">
-              <svg class="destination-card__icon" aria-hidden="true"><symbol id="icon-temp" viewBox="0 0 24 24">
-    <path d="M14 14.76V4a2 2 0 0 0-4 0v10.76a4 4 0 1 0 4 0z"/>
-  </symbol><use href="#icon-temp" /></svg>
-              <div>
-                <p class="destination-card__label">Average temp.</p>
-                <p class="destination-card__value">−63°C</p>
-              </div>
-            </li>
-            <li class="destination-card">
-              <svg class="destination-card__icon" aria-hidden="true"><symbol id="icon-orbit" viewBox="0 0 24 24">
-    <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-30 12 12)"/>
-    <circle cx="12" cy="12" r="3"/>
-  </symbol>
-<use href="#icon-orbit" /></svg>
-              <div>
-                <p class="destination-card__label">Orbital period</p>
-                <p class="destination-card__value">687 days</p>
-              </div>
-            </li>
-            <li class="destination-card">
-              <svg class="destination-card__icon" aria-hidden="true"><use href="#icon-sun" /></svg>
-              <div>
-                <p class="destination-card__label">Distance from Sun</p>
-                <p class="destination-card__value">1.52 AU</p>
-              </div>
-            </li>
-            <li class="destination-card">
-              <svg class="destination-card__icon" aria-hidden="true"><symbol id="icon-moon" viewBox="0 0 24 24">
-    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/>
-  </symbol><use href="#icon-moon" /></svg>
-              <div>
-                <p class="destination-card__label">Moons</p>
-                <p class="destination-card__value">2</p>
-              </div>
-            </li>
-            <li class="destination-card destination-card--wide">
-              <svg class="destination-card__icon" aria-hidden="true"><symbol id="icon-info" viewBox="0 0 24 24">
-    <circle cx="12" cy="12" r="9"/>
-    <path d="M12 11v5M12 8h.01"/>
-  </symbol><use href="#icon-info" /></svg>
-              <div>
-                <p class="destination-card__label">Quick fact</p>
-                <p class="destination-card__value">A day on Mars lasts 24.6 hours.</p>
-              </div>
-            </li>
-          </ul>
         </div>
-      </div>
-    </section>
-    <!-- --------------------------------------------- seção crew ------------------------------------------------------------ -->
-    <section class="crew" id="crew">
-      <div class="crew__content">
-        <div class="crew-title">
-          <h3>MEET YOUR CREW</h3>
+      </section>
+      <!-- --------------------------------------------- seção crew ------------------------------------------------------------ -->
+      <section class="crew" id="crew">
+        <div class="crew__content">
+          <div class="crew-title">
+            <h3>MEET YOUR CREW</h3>
             <div class="crew__popup">
               <h2 class="crew__profission">Commander</h2>
               <h1 class="crew__name">Douglas Hurley</h1>
               <p class="crew__presentation">
-                Douglas Gerald Hurley is an American engineer, former Marine Corps pilot and former NASA astronaut. He launched into space for the third time as commander of Crew Dragon Demo-2.
+                Douglas Gerald Hurley is an American engineer, former Marine
+                Corps pilot and former NASA astronaut. He launched into space
+                for the third time as commander of Crew Dragon Demo-2.
               </p>
             </div>
           </div>
         </div>
-        <img class="crew__popup" src="assets/crew/image-douglas-hurley.png" alt="" />
+        <img
+          class="crew__popup"
+          src="assets/crew/image-douglas-hurley.png"
+          alt=""
+        />
         <div class="crew__popup">
           <nav class="crew__buttons-scroll">
             <div class="crew__button"></div>
             <div class="crew__button"></div>
             <div class="crew__button"></div>
             <div class="crew__button"></div>
-        </nav>
-        <img class="crew__popup" src="" alt="" />
-      </div>
-    </section>
-    <!-- --------------------------------------------- seção technology ------------------------------------------------------------ -->
-    <section class="technology" id="technology">
-      <div class="technology-content">
-        <h2 class="technology__title-page">SPACE LAUNCH 101</h2>
-        <nav class="technology__nav-scrollNumbers">
-          <div class="technology__nav-scrollNumber">1</div>
-          <div class="technology__nav-scrollNumber">2</div>
-          <div class="technology__nav-scrollNumber">3</div>
-        </nav>
-        <div class="technology__textGroup">
-          <p class="technology__subtitle">THE TERMINOLOGY…</p>
-          <h1 class="technology__title">LAUNCH VEHICLE</h1>
-          <p class="technology__text">tA launch vehicle or carrier rocket is a rocket-propelled vehicle used to carry a payload from Earth's surface to space, usually to Earth orbit or beyond. Our WEB-X carrier rocket is the most powerful in operation. Standing 150 metres tall, it's quite an awe-inspiring sight on the launch pad!</p>
+          </nav>
+          <img class="crew__popup" src="" alt="" />
         </div>
-        <img class="technology__image" src="assets/technology/image-launch-vehicle-portrait.jpg" alt="" />
-      </div>
-    </section>
-  </main>
-</body>
-
+      </section>
+      <!-- --------------------------------------------- seção technology ------------------------------------------------------------ -->
+      <section class="technology" id="technology">
+        <div class="technology-content">
+          <h2 class="technology__title-page">SPACE LAUNCH 101</h2>
+          <nav class="technology__nav-scrollNumbers">
+            <div class="technology__nav-scrollNumber">1</div>
+            <div class="technology__nav-scrollNumber">2</div>
+            <div class="technology__nav-scrollNumber">3</div>
+          </nav>
+          <div class="technology__textGroup">
+            <p class="technology__subtitle">THE TERMINOLOGY…</p>
+            <h1 class="technology__title">LAUNCH VEHICLE</h1>
+            <p class="technology__text">
+              tA launch vehicle or carrier rocket is a rocket-propelled vehicle
+              used to carry a payload from Earth's surface to space, usually to
+              Earth orbit or beyond. Our WEB-X carrier rocket is the most
+              powerful in operation. Standing 150 metres tall, it's quite an
+              awe-inspiring sight on the launch pad!
+            </p>
+          </div>
+          <img
+            class="technology__image"
+            src="assets/technology/image-launch-vehicle-portrait.jpg"
+            alt=""
+          />
+        </div>
+      </section>
+    </main>
+    <script src="scripts/script.js"></script>
+  </body>
 </html>
