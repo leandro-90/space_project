@@ -21,15 +21,18 @@ listSelectPlanets.addEventListener("change", (event) => {
   });
 });
 
-// inputSearch.addEventListener("input", () => {
-//   const inputSearchValue = inputSearch.value;
-//   planets.forEach((itemPlanets) => {
-//     const textItemPlanets = itemPlanets.textContent.toLowerCase().trim();
-//     if (inputSearchValue !== textItemPlanets) {
-//       // console.log(itemPlanets);
-//       itemPlanets.style.display = "none";
-//     } else {
-//       itemPlanets.style.display = "flex";
-//     }
-//   });
-// });
+inputSearch.addEventListener("keydown", (event) => {
+  if (event.key === "Enter") {
+    console.log("Telca Enter pressionada!");
+    const inputSearchValue = inputSearch.value;
+    planets.forEach((itemPlanets) => {
+      const textItemPlanets = itemPlanets.textContent.toLowerCase().trim();
+      if (inputSearchValue !== textItemPlanets) {
+        // console.log(itemPlanets);
+        itemPlanets.style.display = "none";
+      } else {
+        itemPlanets.style.display = "flex";
+      }
+    });
+  }
+});
