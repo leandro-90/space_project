@@ -1,10 +1,8 @@
-const listSelectPlanets = document.querySelector(
-  ".destination__select-planets",
-);
-const planets = [
-  ...document.querySelector(".destination-nav__listPlanets").children,
-];
-const inputSearch = document.querySelector(".destination-inputSearch");
+import {
+  listSelectPlanets,
+  planets,
+  inputSearch,
+} from "./components/Constants.js";
 
 listSelectPlanets.addEventListener("change", (event) => {
   const valueItemSelected = event.target.value;
@@ -23,7 +21,6 @@ listSelectPlanets.addEventListener("change", (event) => {
 
 inputSearch.addEventListener("keydown", (event) => {
   if (event.key === "Enter") {
-    console.log("Telca Enter pressionada!");
     const inputSearchValue = inputSearch.value;
     planets.forEach((itemPlanets) => {
       const textItemPlanets = itemPlanets.textContent.toLowerCase().trim();
