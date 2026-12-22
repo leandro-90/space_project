@@ -6,6 +6,7 @@
   background-size: cover;
   background-position: center;
   background-color: var(--color-bg);
+  mask-image: linear-gradient(0deg, #000 92.39%, transparent 100%)
   }
 
 .destination-content {
@@ -155,7 +156,7 @@ cursor: pointer;
 transition: background-color 0.25s, border-color 0.25s;
 }
 
-.destination-nav__listPlanets-item img, 
+.destination-nav__listPlanets-item img,
 .destination-nav__listStars-item img {
 width: 28px;
 height: 28px;
@@ -164,7 +165,7 @@ flex-shrink: 0;
 border-radius: 50%;
 }
 
-.destination-nav__listPlanets-item:hover, 
+.destination-nav__listPlanets-item:hover,
 .destination-nav__listStars-item:hover {
 background: rgba(238, 232, 232, 0.05);
 }
