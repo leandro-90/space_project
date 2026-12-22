@@ -44,13 +44,12 @@ body {
 }
 
 .nav {
-  position: sticky;
   display: flex;
   align-items: center;
-  justify-content: space-between;
   margin-top: 40px;
-
-
+  position: fixed;
+  width: 100%;
+  z-index: 900;
 }
 
 .logo {
@@ -78,9 +77,9 @@ body {
 
 .nav__links {
   width: 736px;
-  position: relative;
   z-index: 2;
   display: flex;
+  align-items: flex-end;
   gap: 48px;
   height: 96px;
   padding: 0 80px 0 123px;
@@ -212,10 +211,9 @@ body {
 
 .destination {
   min-height: 100vh;
-  padding: 43px 73px;
+  padding: 150px 73px 70px;
   background-image: url("../assets/destination/background-destination-desktop.jpg");
   background-color: var(--color-bg);
-  padding: clamp(2rem, 5vw, 4rem) clamp(2rem, 8.5vw, 7.5rem);
   background-size: cover;
   background-position: center;
   background-color: var(--color-bg);
@@ -234,6 +232,7 @@ body {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 0.75rem;
+  align-self: start;
 }
 
 .destination-nameList{
@@ -550,31 +549,27 @@ COLE ESTE BLOCO NO FINAL DO style.css
 
 /* ================= CREW ================= */
 .crew {
+  box-sizing: border-box;
   min-height: 100vh;
-  padding: 212px clamp(2rem, 8.5vw, 7.5rem) 0;
-  background-image: url("../assets/crew/background-crew-desktop.jpg");
-  background-size: cover;
-  background-position: center;
-  background-color: var(--color-bg);
+  padding: 150px ;
+  background: var(--color-bg) url("../assets/crew/background-crew-desktop.jpg") center / cover;
   overflow: hidden;
 }
 
 .crew__content {
-  max-width: 1110px;
-  height: 680px;
+  height: max(680px, calc(100vh - 212px));
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: auto 1fr auto;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr) auto;
   grid-template-areas:
-    "title title"
+    "title image"
     "text  image"
     "dots  image";
   column-gap: 24px;
 }
 
 /* "02 MEET YOUR CREW" */
-.crew-title,
 .crew__title {
   grid-area: title;
   font-family: var(--font-label);
@@ -584,78 +579,93 @@ COLE ESTE BLOCO NO FINAL DO style.css
   text-transform: uppercase;
   color: var(--color-white);
 }
-.crew-title span,
 .crew__title span {
-  margin-right: 18px;
+  margin-right: 24px;
   font-weight: 700;
   color: rgba(255, 255, 255, 0.25);
 }
 
 /* Texto */
-.crew__popup {
+.crew__text {
   grid-area: text;
   align-self: center;
-  max-width: 444px;
+  max-width: 540px;
 }
-.crew__profission {
+.crew__profission,
+.crew__name {
   font-family: var(--font-heading);
   font-weight: 400;
-  font-size: 32px;
-  line-height: 100%;
+  line-height: 1;
   text-transform: uppercase;
+}
+.crew__profission {
+  margin: 0;
+  font-size: 32px;
   color: rgba(255, 255, 255, 0.5);
 }
 .crew__name {
   margin: 15px 0 27px;
-  font-family: var(--font-heading);
-  font-weight: 400;
   font-size: 56px;
-  line-height: 100%;
-  text-transform: uppercase;
   color: var(--color-white);
 }
 .crew__presentation {
+  margin: 0;
   font-family: var(--font-body);
   font-size: 18px;
-  line-height: 180%;
+  line-height: 1.8;
   color: var(--color-text);
 }
 
 /* Bolinhas */
 .crew__buttons-scroll {
   grid-area: dots;
-  align-self: end;
   display: flex;
-  gap: 24px;
+  gap: 40px;
   padding-bottom: 94px;
 }
 .crew__button {
   width: 15px;
   height: 15px;
+  padding: 0;
+  border: 0;
   border-radius: 50%;
   background: var(--color-white);
   opacity: 0.17;
   cursor: pointer;
   transition: opacity 0.3s;
 }
-.crew__button:hover {
-  opacity: 0.5;
-}
-.crew__button--active {
-  opacity: 1;
-}
+.crew__button:hover { opacity: 0.5; }
+.crew__button--active,
+.crew__button--active:hover { opacity: 1; }
 
 /* Foto do tripulante */
 .crew__image {
   grid-area: image;
   align-self: end;
   justify-self: center;
+  box-sizing: border-box;
+  width: 100%;
   height: 100%;
-  max-height: 680px;
-  width: auto;
-  max-width: 100%;
+  min-height: 0;
+  max-height: 752px; /* 672px de foto + 80px de margem inferior */
+  padding-bottom: 80px;
   object-fit: contain;
   object-position: bottom;
+}
+@media (max-width: 900px) {
+  .crew { padding-top: 140px; }
+  .crew__content {
+    height: auto;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    grid-template-areas: "title" "text" "dots" "image";
+    justify-items: center;
+    text-align: center;
+  }
+  .crew__title { margin-bottom: 32px; font-size: 20px; }
+  .crew__name { font-size: clamp(32px, 9vw, 56px); }
+  .crew__buttons-scroll { padding: 32px 0; }
+  .crew__image { height: auto; max-height: 500px; padding-bottom: 0; }
 }
 
 /* ================= TECHNOLOGY ================= */
