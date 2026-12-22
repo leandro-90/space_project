@@ -28,12 +28,13 @@
       href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow&family=Bellefair&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./pages/index.css">
     <title>Frontend Mentor | Space tourism website</title>
   </head>
 
+<!-- pagina inteira -->
   <body>
-    <header class="header">
+    <header class="header" id="home">
       <nav class="nav">
         <div class="logo">
           <img
@@ -45,7 +46,7 @@
         </div>
 
         <ul class="nav__links">
-          <li class="nav__link nav__link--active"><a href="#">Home</a></li>
+          <li class="nav__link"><a href="#home">Home</a></li>
           <li class="nav__link"><a href="#destination">Destination</a></li>
           <li class="nav__link"><a href="#crew">Crew</a></li>
           <li class="nav__link"><a href="#technology">Technology</a></li>
@@ -69,11 +70,13 @@
       </main>
     </header>
     <main>
-      <!-- -------------------------------------------- seção destination ------------------------------------------------------------- -->
+      <!-- seção destination -->
       <section class="destination" id="destination">
         <div class="destination-content">
+
           <!-- Popup dos planetas. -->
           <div class="destination-searchPlanets__popup">
+
             <!--------lista de estrelas(oculta até a js alterna a aba)-->
             <div class="destination-searchStars__popup">
               <div class="destination-nameList">
@@ -85,6 +88,7 @@
                 <p class="destination-nameList__stars">STARS</p>
               </div>
             </div>
+
             <!-- Campo de pesquisa da lista PLANETS e STARS. -->
             <search class="destination-planets__search">
               <label
@@ -101,6 +105,7 @@
                 placeholder="Search planets"
               />
             </search>
+
             <!-- Pesquisa de planetas por opções selecionadas. -->
             <select
               class="destination__select-planets"
@@ -116,6 +121,7 @@
               <option value="pluto">pluto</option>
             </select>
             <select aria-label="Sort Planets">
+
               <!-- Seleção por ordem. -->
               <option value="Sort by">Sort by</option>
               <option value="alphabetical order">alphabetical order</option>
@@ -132,7 +138,7 @@
               <li class="destination-nav__listPlanets-item" id="mars">
                 <img
                   class="destination__iconImageList-planets"
-                  src="assets/destination/image-mars.png"
+                  src="assets/destination/imges-planets/image-mars.png"
                   alt=""
                 />
                 <p class="destination-nav__namePlanet-item">MARS</p>
@@ -140,7 +146,7 @@
               <li class="destination-nav__listPlanets-item" id="earth">
                 <img
                   class="destination__iconImageList-planets"
-                  src="assets/destination/image-earth.png"
+                  src="assets/destination/imges-planets/image-earth.png"
                   alt=""
                 />
                 <p class="destination-nav__namePlanet-item">EARTH</p>
@@ -148,7 +154,7 @@
               <li class="destination-nav__listPlanets-item" id="jupiter">
                 <img
                   class="destination__iconImageList-planets"
-                  src="assets/destination/image-jupiter.png"
+                  src="assets/destination/imges-planets/image-jupiter.png"
                   alt=""
                 />
                 <p class="destination-nav__namePlanet-item">JUPITER</p>
@@ -156,7 +162,7 @@
               <li class="destination-nav__listPlanets-item" id="saturn">
                 <img
                   class="destination__iconImageList-planets"
-                  src="assets/destination/image-saturn.png"
+                  src="assets/destination/imges-planets/image-saturn.png"
                   alt=""
                 />
                 <p class="destination-nav__namePlanet-item">SATURN</p>
@@ -164,7 +170,7 @@
               <li class="destination-nav__listPlanets-item" id="uranus">
                 <img
                   class="destination__iconImageList-planets"
-                  src="assets/destination/image-uranus.webp"
+                  src="assets/destination/imges-planets/image-uranus.png"
                   alt=""
                 />
                 <p class="destination-nav__namePlanet-item">URANUS</p>
@@ -172,7 +178,7 @@
               <li class="destination-nav__listPlanets-item" id="neptune">
                 <img
                   class="destination__iconImageList-planets"
-                  src="assets/destination/image-neptune.png"
+                  src="assets/destination/imges-planets/image-neptune.png"
                   alt=""
                 />
                 <p class="destination-nav__namePlanet-item">NEPTUNE</p>
@@ -180,16 +186,17 @@
               <li class="destination-nav__listPlanets-item" id="pluto">
                 <img
                   class="destination__iconImageList-planets"
-                  src="assets/destination/imagem_plotão.png"
+                  src="assets/destination/imges-planets/image_plutão.png"
                   alt=""
                 />
                 <p class="destination-nav__namePlanet-item">PLUTO</p>
               </li>
             </nav>
           </div>
+          
           <img
             class="destination__image"
-            src="assets/destination/image-mars.png"
+            src="assets/destination/imges-planets/image-mars.webp"
             alt="Foto ilustrativa da estrela sírius"
           />
 
@@ -339,10 +346,10 @@
           </div>
         </div>
       </section>
-      <!-- --------------------------------------------- seção crew ------------------------------------------------------------ -->
+      <!-- seção crew -->
     <section class="crew" id="crew">
   <div class="crew__content">
-    <h2 class="crew__title"><span>02</span>Meet your crew</h2>
+    <h2 class="crew__title">Meet your crew</h2>
 
     <div class="crew__text">
       <p class="crew__profission">Commander</p>
@@ -361,36 +368,38 @@
       <button type="button" class="crew__button" aria-label="Anousheh Ansari"></button>
     </nav>
 
-    <img class="crew__image" src="assets/crew/image-douglas-hurley.png" alt="Douglas Hurley" />
+    <img class="crew__image" src="assets/crew/personagens/image-douglas-hurley.png" alt="Douglas Hurley" />
   </div>
 </section>
-      <!-- --------------------------------------------- seção technology ------------------------------------------------------------ -->
-      <section class="technology" id="technology">
-        <div class="technology-content">
-          <h2 class="technology__title-page">SPACE LAUNCH 101</h2>
-          <nav class="technology__nav-scrollNumbers">
-            <div class="technology__nav-scrollNumber">1</div>
-            <div class="technology__nav-scrollNumber">2</div>
-            <div class="technology__nav-scrollNumber">3</div>
-          </nav>
-          <div class="technology__textGroup">
-            <p class="technology__subtitle">THE TERMINOLOGY…</p>
-            <h1 class="technology__title">LAUNCH VEHICLE</h1>
-            <p class="technology__text">
-              tA launch vehicle or carrier rocket is a rocket-propelled vehicle
-              used to carry a payload from Earth's surface to space, usually to
-              Earth orbit or beyond. Our WEB-X carrier rocket is the most
-              powerful in operation. Standing 150 metres tall, it's quite an
-              awe-inspiring sight on the launch pad!
-            </p>
-          </div>
-          <img
-            class="technology__image"
-            src="assets/technology/image-launch-vehicle-portrait.jpg"
-            alt=""
-          />
-        </div>
-      </section>
+
+      <!-- seção technology -->
+     <section class="technology" id="technology">
+  <div class="technology-content">
+    <h2 class="technology__title-page">Space launch 101</h2>
+
+    <nav class="technology__nav-scrollNumbers">
+      <div class="technology__nav-scrollNumber technology__nav-scrollNumber--active">1</div>
+      <div class="technology__nav-scrollNumber">2</div>
+      <div class="technology__nav-scrollNumber">3</div>
+    </nav>
+
+    <div class="technology__textGroup">
+      <p class="technology__subtitle">The terminology…</p>
+      <h3 class="technology__title">Launch vehicle</h3>
+      <p class="technology__text">
+        A launch vehicle or carrier rocket is a rocket-propelled vehicle used
+        to carry a payload from Earth's surface to space, usually to Earth
+        orbit or beyond. Our WEB-X carrier rocket is the most powerful in
+        operation. Standing 150 metres tall, it's quite an awe-inspiring sight
+        on the launch pad!
+      </p>
+    </div>
+
+    <img class="technology__image"
+        src="assets/technology/image-naves/image-launch-vehicle-portrait.jpg"
+        alt="Foguete sendo lançado" />
+  </div>
+</section>
     </main>
     <script type="module" src="scripts/script.js"></script>
   </body>
