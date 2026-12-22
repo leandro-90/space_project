@@ -1,0 +1,125 @@
+/* ================= TECHNOLOGY ================= */
+.technology {
+  box-sizing: border-box;
+  min-height: 100vh;
+  padding: 160px 0 0;
+  background: var(--color-bg) url("../assets/technology/background-technology-desktop.jpg") center / cover;
+  overflow: hidden;
+}
+.technology-content {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: max(640px, calc(100vh - 242px));
+  display: grid;
+  grid-template-columns: 144px minmax(0, 495px) minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "title title title"
+    "nums  text  image";
+  align-items: center;
+  padding: 0 0 0 165px;
+}
+/* "03 SPACE LAUNCH 101" */
+.technology__title-page {
+  grid-area: title;
+  margin: 0;
+  font-family: var(--font-label);
+  font-weight: 400;
+  font-size: 28px;
+  letter-spacing: 4.72px;
+  text-transform: uppercase;
+  color: var(--color-white);
+}
+.technology__title-page span {
+  margin-right: 24px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.25);
+}
+
+/* Círculos numerados */
+.technology__nav-scrollNumbers {
+  grid-area: nums;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.technology__nav-scrollNumber {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  font-family: var(--font-heading);
+  font-size: 32px;
+  color: var(--color-white);
+  cursor: pointer;
+}
+.technology__nav-scrollNumber:hover { border-color: var(--color-white); }
+.technology__nav-scrollNumber--active {
+  background: var(--color-white);
+  border-color: var(--color-white);
+  color: var(--color-bg);
+}
+
+/* Texto */
+.technology__textGroup { grid-area: text; }
+.technology__subtitle,
+.technology__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+.technology__subtitle {
+  margin: 0;
+  font-size: 32px;
+  color: rgba(255, 255, 255, 0.5);
+}
+.technology__title {
+  margin: 11px 0 17px;
+  font-size: 56px;
+  color: var(--color-white);
+}
+.technology__text {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--color-text);
+}
+
+/* Imagem encostada na borda direita */
+.technology__image {
+  grid-area: image;
+  justify-self: end;
+  align-self: center;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 632px;
+  height: 565px;
+  padding-left: 24px;
+  object-fit: cover;
+}
+
+/* Telas menores */
+@media (max-width: 1100px) {
+
+  .technology { padding: 140px clamp(2rem, 8.5vw, 7.5rem) 48px; }
+
+  .technology-content {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    grid-template-areas: "title" "image" "nums" "text";
+    row-gap: 2rem;
+    justify-items: center;
+    text-align: center;
+  }
+  .technology__nav-scrollNumbers { flex-direction: row; gap: 16px; }
+  .technology__nav-scrollNumber { width: 56px; height: 56px; font-size: 22px; }
+  .technology__title { font-size: clamp(32px, 9vw, 56px); }
+  .technology__image { height: 300px; padding-left: 0; }
+}
