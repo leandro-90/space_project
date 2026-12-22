@@ -33,3 +33,11 @@ inputSearch.addEventListener("keydown", (event) => {
     });
   }
 });
+
+inputSearch.addEventListener("input", () => {
+  if (inputSearch.value === "") {
+    planets.forEach((itemPlanets) => {
+      itemPlanets.style.display = "";
+    });
+  }
+});
