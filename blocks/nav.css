@@ -45,6 +45,14 @@
   transition: opacity 0.3s;
 }
 
+.nav__links {
+  scroll-target-group: auto;
+}
+
+.nav__link a:target-current::after {
+  opacity: 1;
+}
+
 .nav__link {
     counter-increment: nav;
   display: flex;

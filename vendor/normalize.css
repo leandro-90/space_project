@@ -39,14 +39,6 @@ color: var(--color-text);
 font-family: var(--font-body);
 }
 
-/* mostra o risco só no item escolhido */
-body:not(:has(#destination:target, #crew:target, #technology:target)) a[href="#home"]::after,
-body:has(#home:target) a[href="#home"]::after,
-body:has(#destination:target) a[href="#destination"]::after,
-body:has(#crew:target) a[href="#crew"]::after,
-body:has(#technology:target) a[href="#technology"]::after {
-  opacity: 1;
-}
 
 
 html {
