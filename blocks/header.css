@@ -5,12 +5,24 @@
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  background-image: url("../assets/home/background-home-desktop.jpg");
-  background-size: cover;
-  background-position: center;
   padding-left: 65px;
-  mask-image: linear-gradient(180deg, #000 88.39%, transparent 100%)
 }
+
+.header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../assets/home/background-home-desktop.jpg") center / cover;
+  mask-image: linear-gradient(180deg, #000 88.39%, transparent 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.header > .content {
+  position: relative;
+  z-index: 1;
+}
+
 .header__line {
   flex: 1;
   height: 1px;
@@ -20,6 +32,7 @@
   pointer-events: none;
 }
 .content {
+  position: relative;
   flex: 1;
   display: flex;
   align-items: flex-end;
