@@ -4,21 +4,6 @@ import {
   inputSearch,
 } from "./components/Constants.js";
 
-listSelectPlanets.addEventListener("change", (event) => {
-  const valueItemSelected = event.target.value;
-  planets.forEach((itemPlanets) => {
-    const textItemPlanets = itemPlanets.textContent.toLowerCase().trim();
-    if (valueItemSelected !== textItemPlanets) {
-      itemPlanets.style.display = "none";
-    } else {
-      itemPlanets.style.display = "flex";
-    }
-    if (valueItemSelected === "all types") {
-      itemPlanets.style.display = "";
-    }
-  });
-});
-
 inputSearch.addEventListener("keydown", (event) => {
   if (event.key === "Enter") {
     const inputSearchValue = inputSearch.value;
@@ -40,4 +25,19 @@ inputSearch.addEventListener("input", () => {
       itemPlanets.style.display = "";
     });
   }
+});
+
+listSelectPlanets.addEventListener("change", (event) => {
+  const valueItemSelected = event.target.value;
+  planets.forEach((itemPlanets) => {
+    const textItemPlanets = itemPlanets.textContent.toLowerCase().trim();
+    if (valueItemSelected !== textItemPlanets) {
+      itemPlanets.style.display = "none";
+    } else {
+      itemPlanets.style.display = "flex";
+    }
+    if (valueItemSelected === "all types") {
+      itemPlanets.style.display = "";
+    }
+  });
 });

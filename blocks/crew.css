@@ -5,6 +5,7 @@
   padding: 150px ;
   background: var(--color-bg) url("../assets/crew/background-crew-desktop.jpg") center / cover;
   overflow: hidden;
+  mask-image: linear-gradient( 0deg, #000 94.39%, transparent 100%)
 }
 
 .crew__content {
@@ -102,7 +103,12 @@
   margin-bottom: 80px;
   object-fit: contain;
   -webkit-mask-image: linear-gradient(180deg, #000 77.39%, transparent 100%);
+<<<<<<< HEAD
   mask-image: linear-gradient(180deg, #000 77.39%, transparent 100%);
+=======
+  mask-image: linear-gradient(180deg, #000 77.39%, transparent 100%)
+
+>>>>>>> 4fc3ec69cd95f8d2228eef5d355c3a7ffd003186
 }
 
 @media (max-width: 900px) {
