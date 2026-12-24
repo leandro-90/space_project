@@ -8,8 +8,7 @@
 }
 .technology-content {
   box-sizing: border-box;
-  width: 100%;
-  min-height: max(640px, calc(100vh - 242px));
+  min-height: max(540px, calc(100vh - 242px));
   display: grid;
   grid-template-columns: 144px minmax(0, 495px) minmax(0, 1fr);
   grid-template-rows: auto 1fr;
@@ -94,12 +93,11 @@
 /* Imagem encostada na borda direita */
 .technology__image {
   grid-area: image;
-  justify-self: end;
+  justify-self: center;
   align-self: center;
   box-sizing: border-box;
-  width: 100%;
-  max-width: 632px;
-  height: 565px;
+  max-width: 530px;
+  min-height: 420px;
   padding-left: 24px;
   object-fit: cover;
   padding-right:25px

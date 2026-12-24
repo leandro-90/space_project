@@ -24,11 +24,8 @@
       href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow&family=Bellefair&display=swap"
       rel="stylesheet"
     />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow&family=Bellefair&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="./pages/index.css">
+    <link rel="stylesheet" href="./pages/mobile.css">
     <title>Frontend Mentor | Space tourism website</title>
   </head>
 
@@ -46,16 +43,16 @@
         </div>
 
         <ul class="nav__links">
-          <li class="nav__link"><a href="#home">Home</a></li>
-          <li class="nav__link"><a href="#destination">Destination</a></li>
-          <li class="nav__link"><a href="#crew">Crew</a></li>
-          <li class="nav__link"><a href="#technology">Technology</a></li>
+          <li class="nav__link"><a href="#home"><span class="nav__num">00</span>Home</a></li>
+          <li class="nav__link"><a href="#destination"><span class="nav__num">01</span>Destination</a></li>
+          <li class="nav__link"><a href="#crew"><span class="nav__num">02</span>Crew</a></li>
+          <li class="nav__link"><a href="#technology"><span class="nav__num">03</span>Technology</a></li>
         </ul>
 
       </nav>
-      <main class="content">
+      <div class="content">
         <div class="header__content">
-          <div class="header__texts">
+          <div class="header__text">
             <p class="header__text-top">So, you want to travel to</p>
             <h1 class="header__title">Space</h1>
             <p class="header__description">
@@ -68,7 +65,7 @@
 
           <a href="#destination" class="header__explore">Explore</a>
         </div>
-      </main>
+      </div>
     </header>
     <main>
       <!-- seção destination -->
@@ -101,7 +98,6 @@
                 id="search"
                 type="search"
                 autocomplete="off"
-                minlength="5"
                 maxlength="10"
                 placeholder="Search planets"
               />
@@ -135,7 +131,8 @@
             </select>
 
             <!-- Lista de planets -->
-            <nav class="destination-nav__listPlanets" arial-label="Planets">
+            <nav class="destination-nav__listPlanets" aria-label="Planets">
+              <ul>
               <li class="destination-nav__listPlanets-item" id="mars">
                 <img
                   class="destination__iconImageList-planets"
@@ -192,13 +189,14 @@
                 />
                 <p class="destination-nav__namePlanet-item">PLUTO</p>
               </li>
+              </ul>
             </nav>
           </div>
           
           <img
             class="destination__image"
             src="assets/destination/imges-planets/image-mars.webp"
-            alt="Foto ilustrativa da estrela sírius"
+            alt="Planeta Marte"
           />
 
           <!-- Aqui ficará os dados do planeta atual. -->
@@ -207,7 +205,7 @@
               <div class="destination-data__main">
                 <p class="destination-data__index">PLANETS</p>
                 <h2 class="destination-data__title">Mars</h2>
-                <p class="destination-data__description">
+                <p class="destination__description">
                   The fourth planet from the Sun, Mars is a cold, rocky world
                   known for its red appearance, caused by iron oxide in its
                   soil. It’s one of the most explored planets and a key target
@@ -350,7 +348,7 @@
       <!-- seção crew -->
     <section class="crew" id="crew">
   <div class="crew__content">
-    <h2 class="crew__title">Meet your crew</h2>
+    <h2 class="crew__title"><span>02</span>Meet your crew</h2>
 
     <div class="crew__text">
       <p class="crew__profission">Commander</p>
@@ -376,7 +374,7 @@
       <!-- seção technology -->
      <section class="technology" id="technology">
   <div class="technology-content">
-    <h2 class="technology__title-page">Space launch 101</h2>
+    <h2 class="technology__title-page"><span>03</span>Space launch 101</h2>
 
     <nav class="technology__nav-scrollNumbers">
       <div class="technology__nav-scrollNumber technology__nav-scrollNumber--active">1</div>

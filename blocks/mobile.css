@@ -1,0 +1,50 @@
+/* ========== CELULAR: carregar por último ========== */
+
+/* nada passa da largura da tela */
+html, body { overflow-x: clip; }
+
+@media (max-width: 900px) {
+  *, *::before, *::after { box-sizing: border-box; }
+  img { max-width: 100%; }
+
+  /* tira o degradê que deixa faixa escura entre as seções */
+  .header::before, .destination, .crew { mask-image: none; }
+
+  /* menu */
+  .nav { margin-top: 0; padding-left: 0; }
+  .logo { display: none; }
+  .nav__links {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    gap: 0;
+    justify-content: space-around;
+  }
+  .nav__link { font-size: 12px; letter-spacing: 0.08em; }
+  .nav__link a { padding: 20px 4px; }
+  .nav__link a::after { left: 4px; right: 4px; }
+  .nav__num { display: none; }
+
+  /* home */
+  .header { padding: 0; }
+  .content { padding: 100px 24px 48px; }
+  .header__content { flex-direction: column; align-items: center; gap: 48px; text-align: center; }
+  .header__text { max-width: 100%; }
+  .header__text-top { font-size: 16px; }
+  .header__title { font-size: clamp(56px, 20vw, 96px); }
+  .header__description { width: auto; font-size: 15px; }
+  .header__explore { width: 150px; height: 150px; margin: 0; font-size: 20px; }
+
+  /* destination */
+  .destination { padding: 100px 24px 48px; }
+  .destination-content { grid-template-columns: minmax(0, 1fr); }
+  .destination-content > * { grid-column: 1; min-width: 0; }
+  .destination-data { justify-self: stretch; }
+
+  /* crew e technology */
+  .crew { padding: 100px 24px 0; }
+  .crew__image { max-width: 100%; }
+  .technology { padding: 100px 24px 48px; }
+  .technology-content { padding: 0; }
+  .technology__image { width: 100%; min-height: 0; padding: 0; }
+}
